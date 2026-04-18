@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html ng-app="weatherApp">
+<head>
+    <title>Weather Dashboard (ang)</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <style>
+        .error { color: red; }
+    </style>
+</head>
+<body ng-controller="WeatherController">
+
+<h2>Weather Dashboard</h2>
+<button ng-click="loadWeather()">Refresh Weather</button>
+
+<ul>
+    <li ng-repeat="city in weatherData">
+        <strong>{{city.name}}</strong> - 
+        Temp: {{city.temperature}}°C - 
+        Condition: {{city.condition}}
+    </li>
+</ul>
+
+<p class="error">{{errorMsg}}</p>
+
+<script src="ang.js"></script>
+</body>
+</html>
